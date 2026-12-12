@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-13
+
+### Added
+
+- Implemented [Telegram Payment API](https://core.telegram.org/bots/payments-stars) (only for Stars invoices)
+- Implemented [Telegram Mini-Apps](https://core.telegram.org/bots/webapps)
+- Added `/payment` command with the short demonstration of invoices for Telegram Stars
+
 ## [0.3.0] - 2026-11-01
 
 ### Added
